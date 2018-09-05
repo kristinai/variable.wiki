@@ -69,7 +69,21 @@ Video : [https://vimeo.com/162076997](https://vimeo.com/162076997)
 
 By employing these multiple forms of reading the probe request process, The Listener pulls its layers and context apart for examination, experimenting with how we can read and understand the nested technological processes that we rely upon, and how we can critique their implications for privacy and control. "
 
-8) James Birdle
+9) [Critical Engineering - Men in Grey](https://criticalengineering.org/projects/men-in-grey/)
+
+![](https://criticalengineering.org/projects/men-in-grey/images/mig-chat_800.jpg)
+![](https://criticalengineering.org/projects/men-in-grey/images/aksioma-2.jpg)
+
+Video showing intervention in Coffee shop: [https://criticalengineering.org/projects/men-in-grey/videos/men_in_grey-480p.mp4](https://criticalengineering.org/projects/men-in-grey/videos/men_in_grey-480p.mp4)
+
+"The Men In Grey (2009-2014) was a conspiracy, applied research framework and street intervention series that sought to engender greater techno-political subjectivity among computer users as to the growing risk of mass surveillance on computer networks." 
+
+"Used in street interventions and in exhibitions of 'quarantined' M.I.G equipment, this device captures, vocalises and manipulates chat sessions, reconstructs and presents images, web pages and other data harvested from open wireless networks"
+
+The Men in Gray walked around spaces such as coffee shops and their briefcases reflected the content of the nearby network users - much to their dismay. This raised awareness of how susesptible open networks are. Made in 2010 most public wifi is no longer an open network - though it is still relativly common.
+
+
+11) James Birdle
 
 # Who is out there? Who is working in that area
 
