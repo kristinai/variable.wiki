@@ -82,6 +82,16 @@ Video showing intervention in Coffee shop: [https://criticalengineering.org/proj
 
 The Men in Gray walked around spaces such as coffee shops and their briefcases reflected the content of the nearby network users - much to their dismay. This raised awareness of how susesptible open networks are. Made in 2010 most public wifi is no longer an open network - though it is still relativly common.
 
+10) [Data Selfie - Hang Do Thi Duc](https://22-8miles.com/data-selfie/)
+
+![](https://motherboard-images.vice.com/content-images/contentimage/32356/1460142912762961.png?resize=1050:*)
+
+Video: [https://vimeo.com/162094312](https://vimeo.com/162094312)
+
+"Data Selfie is a Chrome browser extension that tracks people while they interact – click, type, scroll, dwell – with content on Facebook and that predicts various personality traits based on that data. I used it for two weeks (April 18 – May 1, 2016) and transformed the results into a time-based data visualization that is presented as a projection on translucent material to represent on the one hand the ‘glassy’ consumer and the transparent person, but also on the other hand the lack of information transparency.
+
+Internet users deliberately create different identities on the different platforms they use. They control how they want to be seen. Data Selfie addresses the curiosity about how the data profiles they make compare to the ones made about them by machines at Facebook, Google and Co. – the only profiles they never get to see, but unconsciously create."
+
 
 11) James Birdle
 
