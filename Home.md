@@ -28,3 +28,20 @@ The installation used facial recognition to search for your identity in the larg
 
 What many people aren't aware of is that you might be included in this facial recognition training dataset because it was created entirely from Flickr. The dataset contains approximately 672,000 identities and 4.2 million photos, all obtained from Flickr without anyone consenting.
 
+4) [Unfit Bits - Tega Brain](http://www.unfitbits.com/)
+
+![](https://payload378.cargocollective.com/1/10/351441/9865351/metronome.gif)
+
+"Does your lifestyle prevent you from qualifying for insurance discounts? 
+Do you lack sufficient time for exercise or have limited access to sports facilities? 
+Maybe you just want to keep your personal data private without having to pay higher insurance premiums for the privilege?
+
+Unfit Bits provides solutions. At Unfit Bits, we are investigating DIY fitness spoofing techniques to allow you to create walking datasets without actually having to share your personal data. These techniques help produce personal data to qualify you for insurance rewards even if you can't afford a high exercise lifestyle. "
+
+5) James Birdle
+
+# Who is out there? Who is working in that area
+
+1)
+
+![](https://redcedarwebsites.com/wp-content/uploads/2018/03/Pribot.png)
