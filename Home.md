@@ -77,3 +77,7 @@ They then experimented with writing out the information in human sentences (with
 This is another visualisation of the same data which is considerably more simple - combining the previous 2 versions to create a humanised interface and display more information at the same time.
 
 ![](http://research.ecuad.ca/lightbeam/images/banners/banner4_deepdive.jpg)
+
+Their 3rd attempt was to create a widget that would display the trackers in real time. The idea is that as a user moves around the internet they will gain awareness of the number of trackers on various sites using an eye symbol to remind the user that they are being watched.
+
+![](http://research.ecuad.ca/lightbeam/images/banners/banner4_widget.jpg)
