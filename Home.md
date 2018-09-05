@@ -42,6 +42,38 @@ Unfit Bits provides solutions. At Unfit Bits, we are investigating DIY fitness s
 
 # Who is out there? Who is working in that area
 
-1)
+1) [Pribot - Polisis ](https://pribot.org/)
 
 ![](https://redcedarwebsites.com/wp-content/uploads/2018/03/Pribot.png)
+
+They used AI to analyse the privacy policies of thousands of websites then created the above interface and a chatbot to make it easy to examine the policy. You can see where your data goes, how long it is stored for, why they are collecting it etc.
+
+"In about 30 seconds, Polisis can read a privacy policy it's never seen before and extract a readable summary, displayed in a graphic flow chart, of what kind of data a service collects, where that data could be sent, and whether a user can opt out of that collection or sharing. "
+
+2) [Lightbeam](https://addons.mozilla.org/en-GB/firefox/addon/lightbeam/) and [Visualising Lightbeam](http://research.ecuad.ca/lightbeam/index.html#visualizations)
+
+![](https://addons.cdn.mozilla.net/user-media/previews/full/116/116420.png?modified=1530208837)
+
+"Using interactive visualizations, Lightbeam enables you to see the first and third party sites you interact with on the Web. As you browse, Lightbeam reveals the full depth of the Web today, including parts that are not transparent to the average user. Using two distinct interactive graphic representations — Graph and List — Lightbeam enables you to examine individual third parties over time and space, identify where they connect to your online activity and provides ways for you to engage with this unique view of the Web."
+
+The problem with Lightbeam is that the interface is impersonal and makes it hard for a user to make sense of their own browsing data. Mozilla recognised this and asked the Emily Carr University of Art and Design to improve the visualisation. They came up with 3 separate visualisation to tackle the different aspects of data privacy.
+
+Their first approach was to show users a visualisation of their browsing history in order to hook them into exploring privacy issues.
+
+![](http://research.ecuad.ca/lightbeam/images/banners/banner6_mybrowsinghistory.png)
+
+- talk about problems with this interface here/ latest development 
+
+Their second approach was targeted towards people who where already familiar with privacy issues and wanted to be able to explore their data, and in the future the larger anonymized aggregated datasets.
+
+![](http://research.ecuad.ca/lightbeam/images/banners/banner2_deepdive.jpg)
+
+I think this visualisation is way too convoluted and difficult to make sense of.
+
+They then experimented with writing out the information in human sentences (with size and opacity of the block being affected by amount of requests and tracking time). I think this is a super effective way to communicate with people as simply looking a links to third parties and numbers does very little to stress the consequences of all this tracking. By writing X is tracking you X amount of times for X amount of time - it brings clarity to the user.
+
+![](http://research.ecuad.ca/lightbeam/images/banners/banner3_deepdive.jpg)
+
+This is another visualisation of the same data which is considerably more simple - combining the previous 2 versions to create a humanised interface and display more information at the same time.
+
+![](http://research.ecuad.ca/lightbeam/images/banners/banner4_deepdive.jpg)
