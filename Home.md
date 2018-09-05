@@ -38,7 +38,20 @@ Maybe you just want to keep your personal data private without having to pay hig
 
 Unfit Bits provides solutions. At Unfit Bits, we are investigating DIY fitness spoofing techniques to allow you to create walking datasets without actually having to share your personal data. These techniques help produce personal data to qualify you for insurance rewards even if you can't afford a high exercise lifestyle. "
 
-5) James Birdle
+5) [Mirror Self Chatbot - Rebecca Ricks](https://beccaricks.space/Mirror-Self-Chatbot)
+
+![](https://freight.cargocollective.com/w/2000/q/94/i/11cd7a0752c856263588223e71060b8cb12eaae76e3cb76875eff5186694824c/chatbot-phone-3.png)
+
+ Mirror Self Chatbot is a meditation on the ways in which our online lives are increasingly mediated and filtered through algorithms that are tailored and personalized to us. Ricks built a chatbot application that allows the user to exchange SMS texts with their online selves.
+
+7) [Unidentified Halo - Rebecca Ricks](https://beccaricks.space/Unidentified-Halo)
+
+In this project Ricks aims to create a wearable garment that will prevent the wearer from face detection/ biometric surveillance. The hat works by creating a halo of infrared light around the users face (not visible to the human eye) - meaning that the wearer would not draw attention to themselves. However the light is visible on surveillance cameras and succesfully prevents her face from being detected by Google's Cloud vision.
+ 
+![](https://freight.cargocollective.com/w/700/q/94/i/c7f2b2314804bc704f9d147aa5fb23ea979010f1fb6a001cccd5d39a08893578/halo4.png)
+![](https://freight.cargocollective.com/w/700/q/94/i/7cb98515cf796abe14d268f3b80191c3ae8b9ceb2c191be91ddc7ce269f39958/halo6.png)
+
+6) James Birdle
 
 # Who is out there? Who is working in that area
 
@@ -81,3 +94,26 @@ This is another visualisation of the same data which is considerably more simple
 Their 3rd attempt was to create a widget that would display the trackers in real time. The idea is that as a user moves around the internet they will gain awareness of the number of trackers on various sites using an eye symbol to remind the user that they are being watched.
 
 ![](http://research.ecuad.ca/lightbeam/images/banners/banner4_widget.jpg)
+
+3) [Trackography - Tactical Tech](https://trackography.org/)
+
+![](https://tacticaltech.org/media/files/projects/big/trackography.png)
+
+Trackography is an open source project of Tactical Tech that aims to increase transparency about the online data industry by illustrating who tracks us online and where our data travels to when we access websites. In particular, Trackography shows:
+
+-the companies that track us
+-the countries which host the servers of the websites we access
+-the countries which host the servers of tracking companies
+-the countries which host the network infrastructure required to reach the servers of websites and tracking companies
+information about how some of the "globally prevailing tracking companies" handle our data based on their privacy policies
+
+4) [Tactical Tech - My shadow](https://myshadow.org/increase-your-privacy)
+
+![](https://tacticaltech.org/media/files/media/myshadow_animation_0.png)
+
+raising awareness/ personification of data / explained very simply
+
+5) [Data Day in London - Tactical Tech](https://tacticaltech.org/projects/11-data-day/)
+
+![](https://tacticaltech.org/media/projects/data-day-in-london.png)
+
