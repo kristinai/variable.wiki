@@ -52,7 +52,14 @@ In this project, Ricks aims to create a wearable garment that will prevent the w
  
 ![](https://freight.cargocollective.com/w/700/q/94/i/c7f2b2314804bc704f9d147aa5fb23ea979010f1fb6a001cccd5d39a08893578/halo4.png)
 
-7) James Birdle
+7) [Data Production Labour - Institute of Human Labour](http://speculative.capital/)
+
+![](http://v2.nl/archive/works/data-production-labour/leadImage)
+
+"
+Participants of Data Production Labour reveal their invisible labour for the Big Data industry by just scrolling through their social media feed. A sensor collects data from the hand movements while using social apps, an emotion-recognition software looks at the face and registers the visceral response to what is seen on the screen. Through this process and the correlations it creates, a receipt is produced that enables participants to demand a payment from those companies."
+
+8) James Birdle
 
 # Who is out there? Who is working in that area
 
@@ -118,3 +125,4 @@ raising awareness/ personification of data / explained very simply
 
 ![](https://tacticaltech.org/media/projects/data-day-in-london.png)
 
+# What’s the interesting message we can send.  Is it about privacy? Or monetization? Or us working for big companies (we are all data farmers)? Or losing control to algorithmically influenced automatic decisions? 
