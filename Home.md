@@ -60,9 +60,14 @@ In this project, Ricks aims to create a wearable garment that will prevent the w
 Participants of Data Production Labour reveal their invisible labour for the Big Data industry by just scrolling through their social media feed. A sensor collects data from the hand movements while using social apps, an emotion-recognition software looks at the face and registers the visceral response to what is seen on the screen. Through this process and the correlations it creates, a receipt is produced that enables participants to demand a payment from those companies."
 
 9) [Wesley Goatly - The Listener](http://www.wesleygoatley.com/the-listener/)
+
+![](http://wesleygoatley.s3.amazonaws.com/wp-content/uploads/2015/07/23224601/IMG_7156-1024x682.jpg)
+
+Video : [https://vimeo.com/162076997](https://vimeo.com/162076997)
+
 "The Listener is surrounded by four speakers, and sonifies detected MAC addresses by mapping each element of the MAC address to a specific vocal sample.  This produces vocal ‘chants’ unique to each wireless device, that call out into the room whenever a probe request is detected.   The signal strength of the device to The Listener determines the volume of the chant, so that it increases as the device approaches it; and from inside The Listener itself, the names of any broadcast SSIDs are then ‘whispered’ through a text-to-speech algorithm and internal speaker.
 
-By employing these multiuple forms of reading the probe request process, The Listener pulls its layers and context apart for examination, experimenting with how we can read and understand the nested technological processes that we rely upon, and how we can critique their implications for privacy and control.
+By employing these multiple forms of reading the probe request process, The Listener pulls its layers and context apart for examination, experimenting with how we can read and understand the nested technological processes that we rely upon, and how we can critique their implications for privacy and control. "
 
 8) James Birdle
 
