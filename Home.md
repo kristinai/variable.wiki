@@ -44,14 +44,15 @@ Unfit Bits provides solutions. At Unfit Bits, we are investigating DIY fitness s
 
  Mirror Self Chatbot is a meditation on the ways in which our online lives are increasingly mediated and filtered through algorithms that are tailored and personalized to us. Ricks built a chatbot application that allows the user to exchange SMS texts with their online selves.
 
-7) [Unidentified Halo - Rebecca Ricks](https://beccaricks.space/Unidentified-Halo)
+6) [Unidentified Halo - Rebecca Ricks](https://beccaricks.space/Unidentified-Halo)
 
-In this project Ricks aims to create a wearable garment that will prevent the wearer from face detection/ biometric surveillance. The hat works by creating a halo of infrared light around the users face (not visible to the human eye) - meaning that the wearer would not draw attention to themselves. However the light is visible on surveillance cameras and succesfully prevents her face from being detected by Google's Cloud vision.
- 
-![](https://freight.cargocollective.com/w/700/q/94/i/c7f2b2314804bc704f9d147aa5fb23ea979010f1fb6a001cccd5d39a08893578/halo4.png)
 ![](https://freight.cargocollective.com/w/700/q/94/i/7cb98515cf796abe14d268f3b80191c3ae8b9ceb2c191be91ddc7ce269f39958/halo6.png)
 
-6) James Birdle
+In this project, Ricks aims to create a wearable garment that will prevent the wearer from face detection/ biometric surveillance. The hat works by creating a halo of infrared light around the users face (not visible to the human eye) - meaning that the wearer would not draw attention to themselves. However the light is visible on surveillance cameras and succesfully prevents her face from being detected by Google's Cloud vision.
+ 
+![](https://freight.cargocollective.com/w/700/q/94/i/c7f2b2314804bc704f9d147aa5fb23ea979010f1fb6a001cccd5d39a08893578/halo4.png)
+
+7) James Birdle
 
 # Who is out there? Who is working in that area
 
